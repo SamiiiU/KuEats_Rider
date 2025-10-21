@@ -66,7 +66,7 @@ function HistoryPage() {
                   <p className="font-semibold">{order.restaurantName}</p>
                   <p className="text-sm text-muted-foreground">{order.customerName}</p>
                 </div>
-                <p className="font-bold text-primary">${order.totalAmount}</p>
+                <p className="font-bold text-primary">PKR {order.totalAmount}</p>
               </div>
               <p className="text-xs text-muted-foreground">{order.deliveredAt?.toLocaleTimeString()}</p>
             </div>
@@ -98,7 +98,7 @@ function ProfilePage() {
         <div className="grid grid-cols-2 gap-4">
           <div className="bg-background p-4 rounded">
             <p className="text-sm text-muted-foreground">Total Earnings</p>
-            <p className="text-2xl font-bold text-primary">${earnings.toFixed(2)}</p>
+            <p className="text-2xl font-bold text-primary">PKR {earnings.toFixed(2)}</p>
           </div>
           <div className="bg-background p-4 rounded">
             <p className="text-sm text-muted-foreground">Deliveries</p>

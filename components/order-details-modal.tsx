@@ -81,11 +81,11 @@ export default function OrderDetailsModal() {
               </div>
               <div className="flex justify-between pt-2 border-t">
                 <span className="font-semibold">Total Amount</span>
-                <span className="font-bold text-primary text-lg">${selectedOrder.totalAmount}</span>
+                <span className="font-bold text-primary text-lg">PKR {selectedOrder.totalAmount}</span>
               </div>
               <div className="flex justify-between text-sm text-muted-foreground">
                 <span>Your Earnings (15%)</span>
-                <span className="font-medium text-primary">${(selectedOrder.totalAmount * 0.15).toFixed(2)}</span>
+                <span className="font-medium text-primary">PKR {(selectedOrder.totalAmount * 0.15).toFixed(2)}</span>
               </div>
             </Card>
           </div>

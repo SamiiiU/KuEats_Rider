@@ -22,7 +22,7 @@ export default function OrderCard({ order, tab }: OrderCardProps) {
 
   const handleAccept = () => {
     acceptOrder(order.id)
-    addToast(`Order accepted from ${order.restaurantName}`, "success")
+    addToast(`Order accepted from PKR {order.restaurantName}`, "success")
   }
 
   const handlePickup = () => {
@@ -32,7 +32,7 @@ export default function OrderCard({ order, tab }: OrderCardProps) {
 
   const handleDeliver = () => {
     deliverOrder(order.id)
-    addToast(`Order delivered! Earned $${(order.totalAmount * 0.15).toFixed(2)}`, "success")
+    addToast(`Order delivered! Earned PKR PKR {(order.totalAmount * 0.15).toFixed(2)}`, "success")
   }
 
   return (
@@ -42,7 +42,7 @@ export default function OrderCard({ order, tab }: OrderCardProps) {
           <p className="font-semibold text-lg">{order.restaurantName}</p>
           <p className="text-sm text-muted-foreground">{order.customerName}</p>
         </div>
-        <p className="font-bold text-primary text-lg">${order.totalAmount}</p>
+        <p className="font-bold text-primary text-lg">PKR {order.totalAmount}</p>
       </div>
 
       <div className="grid grid-cols-2 gap-2 mb-4 text-sm">

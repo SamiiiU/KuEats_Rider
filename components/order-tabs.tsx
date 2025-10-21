@@ -16,7 +16,7 @@ export default function OrderTabs() {
       <div className="flex gap-2 bg-muted p-1 rounded-lg">
         <button
           onClick={() => setActiveTab("nearby")}
-          className={`flex-1 py-2 px-4 rounded font-medium transition-colors ${
+          className={`flex-1 py-2 px-4 rounded font-medium transition-colors PKR {
             activeTab === "nearby"
               ? "bg-primary text-primary-foreground"
               : "text-muted-foreground hover:text-foreground"
@@ -26,7 +26,7 @@ export default function OrderTabs() {
         </button>
         <button
           onClick={() => setActiveTab("in-progress")}
-          className={`flex-1 py-2 px-4 rounded font-medium transition-colors ${
+          className={`flex-1 py-2 px-4 rounded font-medium transition-colors PKR {
             activeTab === "in-progress"
               ? "bg-primary text-primary-foreground"
               : "text-muted-foreground hover:text-foreground"

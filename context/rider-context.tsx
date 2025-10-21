@@ -66,7 +66,7 @@ const generateMockOrders = (): Order[] => {
 }
 
 const VALID_CREDENTIALS = [
-  { username: "rider1", password: "password123", name: "Alex Johnson" },
+  { username: "rider1", password: "password123", name: "Arhum Farooq" },
   { username: "rider2", password: "password123", name: "Maria Garcia" },
   { username: "rider3", password: "password123", name: "James Smith" },
 ]
